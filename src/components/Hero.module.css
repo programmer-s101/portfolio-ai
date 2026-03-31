@@ -84,6 +84,7 @@
   font-weight: 700;
   background: linear-gradient(90deg, #3b82f6 0%, #22d3ee 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
@@ -140,5 +141,48 @@
     clip-path: none;
     border-radius: 24px;
     max-width: 400px;
+  }
+}
+
+.scrollIndicator {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: var(--fg-secondary);
+  animation: float 3s ease-in-out infinite;
+  z-index: 10;
+  transition: opacity 0.3s;
+}
+
+.scrollIndicator:hover {
+  opacity: 0.7;
+}
+
+.scrollText {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-weight: 600;
+  font-family: var(--font-inter), sans-serif;
+  opacity: 0.7;
+}
+
+.scrollLine {
+  width: 1px;
+  height: 48px;
+  background: linear-gradient(to bottom, var(--fg-secondary) 0%, transparent 100%);
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translate(-50%, 0);
+  }
+  50% {
+    transform: translate(-50%, 15px);
   }
 }

@@ -1,15 +1,15 @@
 import Hero from "@/components/Hero";
+import WorkSection from "@/components/WorkSection";
+import SkillsSection from "@/components/SkillsSection";
+import ContactSection from "@/components/ContactSection";
 
 export default function Home() {
   return (
     <main>
       <Hero />
-      {/* 
-        Future Sections can safely be added below the Hero component.
-        <WorkSection />
-        <AboutSection />
-        <ContactSection />
-      */}
+      <WorkSection />
+      <SkillsSection />
+      <ContactSection />
     </main>
   );
 }

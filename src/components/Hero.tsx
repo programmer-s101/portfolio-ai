@@ -45,6 +45,12 @@ export default function Hero() {
         </div>
 
       </div>
+
+      {/* Scroll Down Indicator */}
+      <a href="#work" className={styles.scrollIndicator}>
+        <span className={styles.scrollText}>Intelligence Deployed</span>
+        <div className={styles.scrollLine}></div>
+      </a>
     </section>
   );
 }
