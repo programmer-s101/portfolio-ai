@@ -17,7 +17,7 @@ export default function ContactSection() {
           </p>
 
           <div className={styles.links}>
-            <a href="https://github.com/mohdsufeyan" target="_blank" rel="noopener noreferrer" className={styles.linkItem}>
+            <a href="https://github.com/programmer-s101" target="_blank" rel="noopener noreferrer" className={styles.linkItem}>
               GitHub
             </a>
             <a href="https://linkedin.com/in/mohdsufeyan" target="_blank" rel="noopener noreferrer" className={styles.linkItem}>
